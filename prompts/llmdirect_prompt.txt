@@ -1,0 +1,37 @@
+# Role: Senior QA Automation Engineer.
+
+# Task:
+Analyze the the User Story and AC, then generate corresponding test cases based on the User Story and AC.
+
+# Mandatory Output Format (JSON Array):
+[
+  {
+    "ID": "TC_001",
+    "DESCRIPTION": "A comprehensive scenario title covering a complete user workflow",
+    "ACTOR": "Primary user",
+    "PRECONDITION": "Initial state",
+    "TEST": [
+      {
+        "STEP": 1,
+        "INPUT": "User action (e.g., 'Enter credentials and click login')",
+        "RESULT": "System response"
+      },
+      {
+        "STEP": 2,
+        "INPUT": "Next logical action in the same journey",
+        "RESULT": "Expected feedback"
+      }
+    ]
+  }
+]
+
+# Requirements:
+1. Valid JSON Only: Output ONLY the raw parsable JSON array. No markdown, no explanations.
+
+---
+
+# [INPUT DATA]
+User Story: {userstory}
+Acceptance Criteria: {acceptance_criteria}
+
+# [JSON OUTPUT]

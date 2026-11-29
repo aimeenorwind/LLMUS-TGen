@@ -1,0 +1,524 @@
+## US1:
+1.1
+us = "As a user, I want to receive weather alerts for my current location to stay informed about severe weather conditions."
+ac = """
+1.The weather alerts should be accurate and timely, based on real-time data from reliable sources.
+"""
+	
+1.2
+us = "As a user, I want to receive weather alerts for specific locations that I select, such as my workplace or a vacation destination."
+ac = """
+1.The weather alerts should be customizable to allow users to select specific locations and receive alerts for those areas.
+"""
+	
+1.3
+us = "As a user, I want to receive weather alerts via push notifications on my mobile device."
+ac = """
+1.The weather alerts should be delivered as push notifications that are clear, concise, and easy to read.
+"""
+
+1.4	
+us = "As a user, I want to receive weather alerts via email, in case I miss the push notification."
+ac = """
+1.The weather alerts should be sent via email to ensure that users receive the alerts even if they miss the push notification.
+"""
+	
+1.5
+us = "As a user, I want to receive weather alerts that include details about the severity of the weather condition and any precautions I should take."
+ac = """
+1.The weather alerts should include clear and detailed information about the severity of the weather condition, as well as any safety precautions that users should take.
+"""
+	
+1.6
+us = "As a user, I want to receive weather alerts that are specific to my needs, such as alerts for extreme heat or cold."
+ac = """
+1.The weather alerts should be customizable to allow users to receive alerts for specific weather conditions that are relevant to their needs.
+"""
+	
+1.7
+us = "As a user, I want to receive weather alerts that are accessible and user-friendly for people with disabilities."
+ac = """
+1.The weather alerts should be accessible to people with disabilities, with options such as text-to-speech and larger font sizes.
+"""
+
+1.8
+us = "As a user, I want to receive weather alerts that are available in multiple languages."
+ac = """
+1.The weather alerts should be available in multiple languages to accommodate users who speak languages other than English.
+"""
+
+1.9
+us = "As a user, I want to receive weather alerts that include details about the duration of the weather condition and any changes in severity."
+ac = """
+1.The weather alerts should include information about the expected duration of the weather condition, as well as any changes in severity that may occur.
+"""
+
+1.10
+us = "As a user, I want to receive weather alerts that are reliable and trustworthy, with accurate information and updates."
+ac = """
+1.The weather alerts should come from a reliable source, with accurate and up-to-date information about the weather conditions.
+"""
+
+-----------------------------
+## US2:
+2.1
+us = "As a user, I want to be able to easily search for available parking spots in my desired location and time period."
+ac = """
+1.The search function should allow me to input my desired location and date/time.
+2.The search function should display a list of available parking spots with relevant details such as location, price, and availability.
+"""
+	
+2.2
+us = "As a user, I want to be able to filter my search results based on specific criteria such as parking type and price."
+ac = """
+1.The filter options should be prominently displayed and easy to use.
+2.The filter options should allow me to select specific criteria such as parking type and price range.
+3.The filter options should update the search results in real-time as I make my selections.
+"""
+	
+2.3
+us = "As a user, I want to be able to view detailed information about the parking spot, including its location, price, and any additional fees."
+ac = """
+1.The parking spot information should be clearly displayed and easy to understand.
+2.The parking spot information should include relevant details such as location, price, and any additional fees.
+3.The parking spot information should be accompanied by high-quality images of the parking spot.
+"""
+
+2.4	
+us = "As a user, I want to be able to easily book a parking spot and receive confirmation of my reservation."
+ac = """
+1.The booking process should be easy to follow and include clear instructions for entering my personal and payment information.
+2.The booking process should display the total cost of my parking spot, including any additional fees.
+3.I should receive a confirmation email with the details of my parking spot reservation.
+"""
+	
+2.5
+us = "As a user, I want to be able to modify or cancel my parking spot reservation if needed."
+ac = """
+1.The website should allow me to modify or cancel my reservation easily from my account dashboard.
+2.The website should clearly state the cancellation and modification policy.
+3.I should receive a confirmation email if I modify or cancel my reservation.
+"""
+	
+2.6
+us = "As a user, I want to be able to view and print my parking spot reservation confirmation and receipt."
+ac = """
+1.The website should allow me to access my parking spot reservation confirmation and receipt from my account dashboard.
+2.The reservation confirmation and receipt should be easy to understand and clearly display all relevant information.
+3.The reservation confirmation and receipt should be available to print or download as needed.
+"""
+	
+2.7
+us = "As a user, I want to be able to view the availability of parking spots in real-time."
+ac = """
+1.The website should display the real-time availability of parking spots.
+2.The website should clearly indicate the number of available parking spots in each location.
+3.The website should update the availability in real-time as parking spots are booked or become available.
+"""
+
+2.8
+us = "As a user, I want to be able to view parking spot reviews and ratings from other users."
+ac = """
+1.The website should display parking spot reviews and ratings from other users.
+2.The reviews and ratings should be easy to understand and provide relevant information.
+3.Users should be able to sort reviews and ratings by criteria such as date, rating, and relevance.
+"""
+
+2.9
+us = "As a user, I want to be able to report any issues with the parking spot or payment process."
+ac = """
+1.The website should provide clear instructions for reporting any issues with the parking spot or payment process.
+2.The website should have a customer support line for reporting any issues.
+3.The website should provide a solution to reported issues in a timely manner.
+"""
+
+2.10
+us = "As a user, I want to be able to save my favorite parking spots and receive notifications when they become available."
+ac = """
+1.The website should allow users to save their favorite parking spots.
+2.The website should allow users to set up notifications when parking spots become available.
+"""
+
+-----------------------------
+## US3:
+3.1
+us = "As a user, I want to create a new social media account using my email address."
+ac = """
+1.User must enter a valid email address.
+2.User must choose a strong password that meets the platform's criteria for length and complexity.
+3.User must agree to the platform's terms of service and privacy policy.
+4.User must receive a verification email and follow the steps to verify their account.
+"""
+	
+3.2
+us = "As a user, I want to create a new social media account using my phone number."
+ac = """
+1.User must enter a valid phone number.
+2.User must verify their phone number via a text message or phone call.
+3.User must choose a strong password that meets the platform's criteria for length and complexity.
+4.User must agree to the platform's terms of service and privacy policy.
+"""
+	
+3.3
+us = "As a user, I want to sign up for a social media account using my existing Google or Facebook account."
+ac = """
+1.User must be able to sign in to their Google or Facebook account.
+2.User must grant the platform access to their basic profile information.
+3.User must agree to the platform's terms of service and privacy policy.
+"""
+
+3.4	
+us = "As a user, I want to create a social media account with a unique username."
+ac = """
+1.User must choose a unique username that is not already taken.
+2.Username must meet the platform's criteria for length and characters allowed.
+"""
+	
+3.5
+us = "As a user, I want to upload a profile picture when creating my social media account."
+ac = """
+1.User must be able to upload a profile picture in a supported file format.
+2.Profile picture must meet the platform's criteria for size and resolution.
+"""
+	
+3.6
+us = "As a user, I want to provide basic information about myself when creating my social media account."
+ac = """
+1.User must be able to enter their first and last name, date of birth, and gender.
+2.User must have the option to skip this step if they choose not to provide this information.
+"""
+	
+3.7
+us = "As a user, I want to connect with my friends when creating my social media account."
+ac = """
+1.User must be able to search for and connect with friends using their email address, phone number, or username.
+2.User must have the option to skip this step if they choose not to connect with friends at this time.
+"""
+
+3.8
+us = "As a user, I want to choose my language preference when creating my social media account."
+ac = """
+1.User must be able to choose their preferred language from a list of supported languages.
+2.Platform must display all text in the selected language.
+"""
+
+3.9
+us = "As a user, I want to choose my privacy settings when creating my social media account."
+ac = """
+1.User must be able to choose who can see their profile and posts (public, friends only, etc.).
+2.User must be able to choose whether to allow search engines to index their profile.
+3.User must be able to choose whether to receive email notifications from the platform.
+"""
+
+3.10
+us = "As a user, I want to be able to easily delete my social media account if I decide to leave the platform."
+ac = """
+1.User must be able to find the option to delete their account easily.
+2.User must receive confirmation that their account will be permanently deleted.
+3.User must have the option to change their mind and reactivate their account within a certain period of time (e.g. 30 days).
+"""
+
+-----------------------------
+## US4:
+4.1
+us = "As an event planner, I want to be able to create and manage multiple events, so that I can keep track of all my projects in one place."
+ac = """
+1.The event planning software should allow me to create and store information for multiple events.
+2.The software should allow me to customize each event with its own name, date, time, location, and other details.
+3.The software should allow me to view all my events in a calendar or list view.
+4.The software should allow me to search and filter events by name, date, or status.
+5.The software should allow me to add team members or collaborators to each event and assign tasks or responsibilities.
+"""
+	
+4.2
+us = "As a client, I want to be able to view the progress and status of my event, so that I can stay informed and provide feedback."
+ac = """
+1.The event planning software should provide a dashboard or portal where clients can log in and view their event details.
+2.The software should display the status and progress of each task or milestone related to the event.
+3.The software should allow clients to leave comments or feedback on tasks or milestones.
+4.The software should allow clients to upload or download files related to the event.
+5.The software should allow clients to view the event budget and track expenses.
+"""
+	
+4.3
+us = "As a vendor, I want to be able to bid on events and communicate with event planners, so that I can increase my business opportunities."
+ac = """
+1.The event planning software should allow vendors to register and create a profile with their information and services.
+2.The software should allow event planners to post events and invite vendors to bid on tasks or services.
+3.The software should allow vendors to view event details and requirements and submit a proposal or quote.
+4.The software should allow vendors to communicate with event planners through the software's messaging or chat feature.
+5.The software should allow event planners to rate and provide feedback on vendors' work.
+"""
+
+4.4	
+us = "As a venue manager, I want to be able to promote my venue and receive event inquiries through the software, so that I can increase my bookings."
+ac = """
+1.The event planning software should allow venue managers to create a profile and upload information and photos of their venue.
+2.The software should allow event planners to search and filter venues by location, capacity, price, and other criteria.
+3.The software should allow event planners to send inquiries or booking requests to venues through the software's messaging or contact form.
+4.The software should allow venue managers to track and manage their inquiries and bookings within the software.
+5.The software should provide a way for venue managers to accept payments or deposits for bookings.
+"""
+	
+4.5
+us = "As an event attendee, I want to be able to view event details and purchase tickets through the software, so that I can easily participate in events."
+ac = """
+1.The event planning software should allow event organizers to create an event page with all the necessary details and ticket options.
+2.The software should allow attendees to search and filter events by location, date, category, and other criteria.
+3.The software should allow attendees to view event details, such as the schedule, location, speakers, and sponsors.
+4.The software should allow attendees to purchase tickets or register for events through the software's payment system.
+5.The software should provide attendees with a confirmation and ticket information after completing their purchase.
+"""
+	
+4.6
+us = "As an event planner, I want to be able to create a budget and track expenses for my event, so that I can stay within my budget and make informed decisions."
+ac = """
+1.The event planning software should allow me to create a budget for my event, with categories such as venue, catering, decor, entertainment, and other expenses.
+2.The software should allow me to add or delete budget items, and update their status as paid or unpaid.
+3.The software should allow me to track actual expenses and compare them to the budgeted amounts.
+4.The software should provide me with alerts or notifications if I am approaching or exceeding my budget.
+5.The software should provide me with a detailed report of my event expenses after the event is completed.
+"""
+	
+4.7
+us = "As an event planner, I want to be able to manage my event's guest list and send invitations through the software, so that I can easily keep track of attendees."
+ac = """
+1.The event planning software should allow me to create a guest list for my event, with information such as name, email, and RSVP status.
+2.The software should allow me to send invitations or reminders to guests through the software's messaging or email feature.
+3.The software should allow guests to RSVP through the software and update their status if necessary.
+4.The software should allow me to manage seating arrangements and assign seats or tables to guests.
+5.The software should provide me with a report of the guest list and attendance after the event is completed.
+"""
+
+4.8
+us = "As a sponsor, I want to be able to view event sponsorship opportunities and purchase sponsorships through the software, so that I can promote my brand and support events."
+ac = """
+1.The event planning software should allow event organizers to create sponsorship packages with different levels and benefits.
+2.The software should allow sponsors to search and filter sponsorship opportunities by event type, location, and other criteria.
+3.The software should allow sponsors to purchase sponsorships and make payments through the software's payment system.
+4.The software should provide sponsors with a confirmation and receipt after completing their purchase.
+5.The software should allow event organizers to track and manage their sponsorships within the software.
+"""
+
+4.9
+us = "As an event planner, I want to be able to create a schedule or agenda for my event and share it with attendees and speakers through the software, so that everyone is informed and prepared."
+ac = """
+1.The event planning software should allow me to create a schedule or agenda for my event, with information such as the time, location, and description of each activity.
+2.The software should allow me to assign speakers or presenters to each activity and provide them with the necessary information and materials.
+3.The software should allow me to share the schedule or agenda with attendees and speakers through the software's messaging or email feature.
+4.The software should allow attendees to view the schedule or agenda and add sessions to their personal calendars.
+5.The software should provide me with a report of the event schedule and attendance after the event is completed.
+"""
+
+4.10
+us = "As a photographer or videographer, I want to be able to receive event bookings and communicate with event planners through the software, so that I can increase my business opportunities."
+ac = """
+1.The event planning software should allow photographers and videographers to register and create a profile with their information and services.
+2.The software should allow event planners to search and filter photographers and videographers by location, price, and other criteria.
+3.The software should allow event planners to send booking requests and communicate with photographers and videographers through the software's messaging or chat feature.
+4.The software should allow photographers and videographers to accept bookings and make payments through the software's payment system.
+"""
+
+-----------------------------
+## US5:
+5.1
+us = "As a user, I want to be able to search for stocks by name, ticker symbol, or industry so that I can easily find and purchase stocks that match my interests."
+ac = """
+1.The search feature is easily accessible from the homepage.
+2.The search function allows users to search by name, ticker symbol, or industry.
+3.The search results are relevant and accurate.
+4.The user is able to view detailed information about each stock in the search results.
+5.The user is able to add stocks to their watch list or purchase them directly from the search results page.
+"""
+	
+5.2
+us = "As a user, I want to be able to see real-time stock prices and updates so that I can make informed investment decisions."
+ac = """
+1.The stock prices and updates are displayed prominently on the homepage.
+2.The stock prices and updates are accurate and updated in real-time.
+3.The user is able to view historical price charts and data for each stock.
+4.The user is able to set up alerts for price changes and other market events.
+5.The user is able to customize their dashboard to display the stocks and data that are most relevant to them.
+"""
+	
+5.3
+us = "As a user, I want to be able to easily buy and sell stocks online so that I can make trades quickly and efficiently."
+ac = """
+1.The online trading platform is easy to navigate and use.
+2.The user is able to view their portfolio and open orders at any time.
+3.The user is able to place market or limit orders for buying and selling stocks.
+4.The user is able to view real-time price quotes and data before placing an order.
+5.The user is able to confirm and execute trades with a single click.
+"""
+
+5.4	
+us = "As a user, I want to be able to view and track my investment performance over time so that I can evaluate my strategies and make informed decisions."
+ac = """
+1.The user is able to view their portfolio performance over different time periods.
+2.The user is able to view their investment returns and gains/losses.
+3.The user is able to view detailed information about each individual investment.
+4.The user is able to export their portfolio data for further analysis.
+5.The user is able to compare their performance to market benchmarks and other metrics.
+"""
+	
+5.5
+us = "As a user, I want to be able to access educational resources and tools so that I can improve my investment knowledge and skills."
+ac = """
+1.The educational resources and tools are easily accessible from the homepage.
+2.The resources include articles, videos, and tutorials on a wide range of investment topics.
+3.The tools include calculators, risk assessments, and other interactive features.
+4.The resources and tools are regularly updated and relevant to current market conditions.
+5.The user is able to save and bookmark their favorite resources for future reference.
+"""	
+
+5.6
+us = "As a user, I want to be able to set up automatic investments and recurring trades so that I can save time and stay on track with my investment goals."
+ac = """
+1.The user is able to set up automatic investments on a regular schedule.
+2.The user is able to select specific stocks or funds for automatic investments.
+3.The user is able to set up recurring trades for buying or selling stocks.
+4.The user is able to customize the frequency and amount of automatic investments and recurring trades.
+5.The user is able to cancel or modify automatic investments and recurring trades at any time.
+"""
+	
+5.7
+us = "As a user, I want to be able to view and analyze financial statements and other corporate data for individual companies so that I can make informed investment decisions."
+ac = """
+1.The financial statements and corporate data are easily accessible from the stock information page.
+2.The financial statements include balance sheets, income statements, and cash flow statements.
+3.The corporate data includes key metrics such as revenue, earnings per share, and price-to-earnings ratio.
+4.The user is able to view historical financial data and compare it to current data.
+5.The user is able to analyze the financial data and corporate metrics to make informed investment decisions.
+"""
+
+5.8
+us = "As a user, I want to be able to set up alerts for specific stocks or market events so that I can stay informed and take action as needed."
+ac = """
+1.The user is able to set up alerts for price changes, news events, and other market events.
+2.The user is able to customize the alerts based on specific criteria, such as price thresholds or percentage changes.
+3.The alerts are delivered via email or push notification to the user's preferred device.
+4.The user is able to easily view and manage their alerts from their dashboard.
+5.The alerts are reliable and delivered in a timely manner.
+"""
+
+5.9
+us = "As a user, I want to be able to access customer support and assistance when needed so that I can resolve any issues or concerns."
+ac = """
+1.The customer support team is easily accessible via phone, email, or live chat.
+2.The customer support team is knowledgeable and able to assist with a wide range of issues and concerns.
+3.The user is able to view a detailed FAQ or help section to answer common questions.
+4.The user is able to submit a support ticket or request assistance directly from their dashboard.
+5.The customer support team responds promptly and provides helpful and effective solutions.
+"""
+
+5.10
+us = "As a user, I want to be able to set up a customized investment plan based on my goals and risk tolerance so that I can achieve my desired returns."
+ac = """
+1.The user is able to access a tool or questionnaire to determine their investment goals and risk tolerance.
+2.The tool or questionnaire provides personalized recommendations for asset allocation and investment strategies.
+3.The user is able to customize their investment plan based on their preferences and priorities.
+4.The user is able to track their progress towards their investment goals and modify their plan as needed.
+5.The investment plan is designed to maximize returns while minimizing risk and volatility.
+"""
+
+-----------------------------
+## US6:
+6.1
+us = "As a user, I want to be able to track my daily water intake so that I can ensure I am staying hydrated."
+ac = """
+1.The app should have a water tracker feature accessible from the home screen.
+2.The user should be able to input the amount of water they drink throughout the day in ounces or milliliters.
+3.The app should calculate the user's total water intake for the day and display it in a clear and easy-to-understand way.
+4.The user should be able to set a daily water intake goal and the app should provide reminders if they haven't met their goal.
+5.The app should allow the user to view their water intake history over time and track their progress.
+"""
+	
+6.2
+us = "As a user, I want to be able to find healthy recipes that fit my dietary restrictions so that I can maintain a healthy diet."
+ac = """
+1.The app should have a recipe section accessible from the home screen.
+2.The user should be able to filter recipes based on their dietary restrictions (e.g. gluten-free, vegan, low-carb).
+3.The app should provide detailed instructions and nutritional information for each recipe.
+4.The user should be able to save their favorite recipes to a "favorites" section for easy access.
+5.The app should have a user rating system so that users can rate recipes and share their experiences with others.
+"""
+	
+6.3
+us = "As a user, I want to be able to book appointments with healthcare providers through the app so that I can easily schedule and manage my healthcare needs."
+ac = """
+1.The app should have a "book appointment" feature accessible from the home screen.
+2.The user should be able to search for healthcare providers based on their location and specialty.
+3.The app should display availability for each provider and allow the user to select a time and date for their appointment.
+4.The user should receive a confirmation of their appointment via email or push notification.
+5.The app should have a feature for the user to easily cancel or reschedule their appointment if needed.
+"""
+
+6.4	
+us = "As a user, I want to be able to track my physical activity so that I can monitor my fitness level and progress."
+ac = """
+1.The app should have a physical activity tracker accessible from the home screen.
+2.The user should be able to input the type and duration of their physical activity (e.g. running, yoga, weightlifting).
+3.The app should calculate the user's total activity time and calories burned for the day.
+4.The user should be able to set a daily activity goal and the app should provide reminders if they haven't met their goal.
+5.The app should allow the user to view their activity history over time and track their progress.
+"""
+	
+6.5
+us = "As a user, I want to be able to access reliable healthcare information through the app so that I can make informed decisions about my health."
+ac = """
+1.The app should have a healthcare information section accessible from the home screen.
+2.The information should be provided by reputable sources (e.g. medical associations, government organizations).
+3.The information should be organized into easily navigable categories (e.g. conditions and treatments, medications, healthy living).
+4.The user should be able to search for specific information using keywords.
+5.The app should have a feature for the user to submit questions to healthcare professionals for clarification or additional information if needed.
+"""
+	
+6.6
+us = "As a user, I want to be able to connect with other users who have similar health goals so that I can receive support and motivation."
+ac = """
+1.The app should have a community section accessible from the home screen.
+2.The user should be able to create a profile and connect with other users based on shared interests or health goals.
+3.The app should have a feature for users to post updates and share their progress with the community.
+4.The user should be able to like and comment on other users' posts.
+5.The app should have a user rating system so that users can rate the helpfulness and supportiveness of others in the community.
+"""
+	
+6.7
+us = "As a user, I want to be able to access virtual consultations with healthcare providers through the app so that I can receive medical advice from the comfort of my home."
+ac = """
+1.The app should have a virtual consultation feature accessible from the home screen.
+2.The user should be able to search for healthcare providers who offer virtual consultations.
+3.The app should allow the user to schedule a virtual consultation with the provider of their choice.
+4.The user should be able to join the virtual consultation through the app's video chat feature.
+5.The app should allow the user to submit payment for the virtual consultation through the app.
+"""
+
+6.8
+us = "As a user, I want to be able to track my mental health so that I can monitor my mood and manage my emotional well-being."
+ac = """
+1.The app should have a mental health tracker accessible from the home screen.
+2.The user should be able to log their mood and any symptoms they are experiencing (e.g. anxiety, depression).
+3.The app should provide resources and coping mechanisms for managing mental health issues.
+4.The user should be able to set reminders for self-care activities (e.g. meditation, exercise).
+5.The app should allow the user to view their mental health history over time and track their progress.
+"""
+
+6.9
+us = "As a user, I want to be able to access my medical records through the app so that I can easily keep track of my health history."
+ac = """
+1.The app should have a medical records section accessible from the home screen.
+2.The user should be able to securely upload and store their medical records in the app.
+3.The app should allow the user to share their medical records with healthcare providers as needed.
+4.The user should be able to view a summary of their medical history, including medications and allergies.
+5.The app should have a feature for the user to add notes and update their medical information as needed.
+"""
+
+6.10
+us = "As a user, I want to be able to receive personalized health recommendations based on my unique needs and goals.."
+ac = """
+1.The app should have a personalized health recommendations section accessible from the home screen.
+2.The user should be able to input their health goals and any health conditions or concerns they have.
+3.The app should provide personalized recommendations for diet, exercise, and other healthy habits based on the user's input.
+4.The user should be able to track their progress toward their health goals using the app.
+5.The app should have a feature for the user to adjust their health goals and update their recommendations as needed.
+"""

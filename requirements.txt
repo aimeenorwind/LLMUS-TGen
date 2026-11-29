@@ -1,0 +1,12 @@
+# Verified against the Python 3.12 environment used to prepare this snapshot.
+requests==2.32.2
+networkx==3.2.1
+tabulate==0.9.0
+openpyxl==3.1.2
+numpy==1.26.4
+scipy==1.13.1
+sentence-transformers==4.1.0
+torch==2.7.0
+matplotlib==3.8.4
+jupyterlab==4.0.11
+ipykernel==6.28.0

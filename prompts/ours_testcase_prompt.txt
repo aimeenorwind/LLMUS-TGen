@@ -1,0 +1,49 @@
+Act as a Senior QA Automation Engineer. 
+I will provide a User Story, Acceptance Criteria, and a logical execution path.
+
+Your task is to analyze the path and decide whether to split it into MULTIPLE independent test cases or keep it as ONE.
+
+**SPLITTING RULES**:
+- If the path contains multiple independent testing goals (e.g., different parameter combinations, or separate business rules), you MUST split them into separate test cases.
+- If the path steps are logically sequential and cannot be meaningfully separated (e.g., login -> search -> view result), keep them as ONE test case.
+- Each test case should be a self-contained verification of one specific aspect.
+- Splitting may only DIVIDE the given path into independently verifiable parts. It must NOT add anything: no new inputs, steps, conditions, mechanisms, subsystems, or expected results that the path does not state.
+
+**OUTPUT FORMAT**: a JSON ARRAY of test case objects. Even if only one test case, output a list with one element.
+
+**Each test case object must have**:
+{
+  "DESCRIPTION": "A concise and clear test case title",
+  "ACTOR": "External actor of the test case",
+  "PRECONDITION": "A concise statement of the precondition required for this test case (one short sentence only). If no precondition is needed, leave it as an empty string ("")",
+  "TEST": [
+    {
+      "STEP": "sequential numbering within this test case",
+      "INPUT": "input by actors",
+      "RESULT": "system expected result of the step"
+    }
+  ]
+}
+
+Important:
+1. Steps within each test case must be renumbered starting from 1.
+2. Respond only with the JSON I requested, without markdown formatting, triple backticks, or explanations.
+3. All steps must be concise, clear, and focused, without redundancy or unnecessary steps.
+4. Each INPUT and RESULT must describe the actor’s action and expected system response explicitly, without redundancy or unnecessary detail.
+5. Never invent a mechanism or condition that the path does not contain (for example "without requiring a page refresh", "sorted by price", "within 30 seconds"). Every INPUT and RESULT must be derivable from the given path.
+
+### INPUT CONTEXT
+- **User Story:** {us}
+- **Acceptance Criteria:** {ac}
+- **Scenario Name:** {scenario_name}
+- **Path Type:** {path_type}
+
+### LOGICAL EXECUTION PATH (step sequence)
+{path_execution_text}
+
+### TASK
+Analyze the path above. Determine if it contains multiple independent testable units.
+For example, if the path includes different parameter choices (like Market vs Limit), or different conditions (overdue vs not overdue), they should be separate test cases.
+If the path is a single coherent flow, keep it as one.
+
+Output a JSON array of test case objects as specified in the system instruction.
